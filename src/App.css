@@ -1,0 +1,35 @@
+.App { 
+  max-width: 800px; 
+  margin: 0 auto; 
+  padding: 16px;
+  font-family: sans-serif; 
+}
+
+.App-header { 
+  margin-bottom: 12px;
+}
+
+.controls { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 8px; 
+  margin: 12px 0; 
+}
+
+.btn, .connect-btn { 
+  padding: 8px 12px; 
+  border: 1px solid #ccc; 
+  background: #fff; 
+  cursor: pointer; 
+}
+
+.wallet-info, .status, .info, .moves { 
+  padding: 10px; 
+  border: 1px solid #eee; 
+  margin: 8px 0; 
+}
+
+.status p { 
+  margin: 0; 
+}
+
