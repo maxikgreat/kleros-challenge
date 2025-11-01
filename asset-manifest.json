@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kleros-challenge/static/css/main.81ef0bc5.css",
+    "main.js": "/kleros-challenge/static/js/main.a0db7caa.js",
+    "index.html": "/kleros-challenge/index.html",
+    "main.81ef0bc5.css.map": "/kleros-challenge/static/css/main.81ef0bc5.css.map",
+    "main.a0db7caa.js.map": "/kleros-challenge/static/js/main.a0db7caa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.81ef0bc5.css",
+    "static/js/main.a0db7caa.js"
+  ]
+}
